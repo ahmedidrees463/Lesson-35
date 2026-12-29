@@ -54,8 +54,7 @@ def generate_braces(current, open_count, close_count, total_pairs):
     if len(current) == total_pairs * 2:
         print(current)
         return
- 
-    # Add opening brace if possible
+
     if open_count < total_pairs:
         generate_braces(current + "{", open_count + 1, close_count, total_pairs)
  
